@@ -1,0 +1,7 @@
+__pycache__/
+*.bin
+*.rom
+*.wad
+*.WAD
+*.mp3
+*.wav
